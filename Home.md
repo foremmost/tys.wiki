@@ -13,22 +13,22 @@ Test your skills
   
 ### Интерфейс программы:
 
-class Tys{
-  construct(){
-    // questions
-    // answers
-    // name
-    // ratings
-    // свойства
-  }
-  // методы
-  loadQuestions(){}
-  chooseAnswer(){}
-  calcAnswers(){}
-  inputName(){}
-  saveResult(){}
-  getRatings(){}
-}
+`class Tys{`
+  `construct(){`
+    `// questions`
+    `// answers`
+    `// name`
+    `// ratings`
+    `// свойства`
+  `}`
+  `// методы`
+  `loadQuestions(){}`
+  `chooseAnswer(){}`
+  `calcAnswers(){}`
+  `inputName(){}`
+  `saveResult(){}`
+  `getRatings(){}`
+`}`
 Свойство _questions_
  Массив объектов с вопросами
  Объект вопроса:  
