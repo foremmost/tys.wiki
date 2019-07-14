@@ -16,12 +16,12 @@ Test your skills
 ### Интерфейс программы:
 
  ```javascript
-class Tys{`
- `construct(){`
-     `// questions`
-     `// answers`
-     `// name`
-     `// ratings`
+class Tys{
+   construct(){
+     // questions
+     // answers
+     // name
+     // ratings
    }
    // методы
    loadQuestions(){}
@@ -45,8 +45,9 @@ class Tys{`
    };
    answer(объект ответа): {id(Number),title(String),correct(Boolean)};
 ```
-```javascript
+
 ### Свойство _answers_
+```javascript
 // Массив объектов ответов
 // Объект ответа: 
 {questId(Number),answersIds(Array)}
