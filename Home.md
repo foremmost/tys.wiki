@@ -57,7 +57,13 @@ class Tys{
 ```javascript
  //Строка с именем пользователя
 ```
-
+### Метод _loadQuestions_
+### Метод _chooseAnswer_
+### Метод _calcAnswers_
+### Метод _inputName_
+### Метод _saveResult_
+### Метод _getRatings_
+  
 
 
 
