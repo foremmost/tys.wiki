@@ -13,22 +13,24 @@ Test your skills
   
 ### Интерфейс программы:
 
-`class Tys{`
-  `construct(){`
-    `// questions`
-    `// answers`
-    `// name`
-    `// ratings`
-    `// свойства`
-  `}`
-  `// методы`
-  `loadQuestions(){}`
-  `chooseAnswer(){}`
-  `calcAnswers(){}`
-  `inputName(){}`
-  `saveResult(){}`
-  `getRatings(){}`
-`}`
+ `class Tys{`
+ `construct(){`
+     `// questions`
+     `// answers`
+     `// name`
+     `// ratings`
+   }
+   // методы
+   loadQuestions(){}
+   chooseAnswer(){}
+   calcAnswers(){}
+   inputName(){}
+   saveResult(){}
+  getRatings(){}
+ }`
+
+***
+
 Свойство _questions_
  Массив объектов с вопросами
  Объект вопроса:  
@@ -43,7 +45,8 @@ Test your skills
  Массив объектов ответов
  Объект ответа: {questId(Number),answersIds(Array)}
   
-
+Свойство _name_
+ Строка с именем пользователя
 
 
 
