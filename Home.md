@@ -10,10 +10,13 @@ Test your skills
   - Загрузка файла вопросов
   - Рейтинг опрошенных
   
+
+***
   
 ### Интерфейс программы:
 
- `class Tys{`
+ ```javascript
+class Tys{`
  `construct(){`
      `// questions`
      `// answers`
@@ -26,28 +29,33 @@ Test your skills
    calcAnswers(){}
    inputName(){}
    saveResult(){}
-  getRatings(){}
- }`
+   getRatings(){}
+ }
+```
 
-***
+### Свойство _questions_
 
-Свойство _questions_
- Массив объектов с вопросами
- Объект вопроса:  
+```javascript
+/* Массив объектов с вопросами */
+/* Объект вопроса:  */
    question:{
-    id(Number),
+    id(Number)
     title(String) // Заголовок вопроса (строка)
-,answers(Array) // Варианты ответов (массив объектов ответов)
+    answers(Array) // Варианты ответов (массив объектов ответов)
    };
    answer(объект ответа): {id(Number),title(String),correct(Boolean)};
-
-Свойство _answers_
- Массив объектов ответов
- Объект ответа: {questId(Number),answersIds(Array)}
+```
+```javascript
+### Свойство _answers_
+// Массив объектов ответов
+// Объект ответа: 
+{questId(Number),answersIds(Array)}
+```
   
-Свойство _name_
- Строка с именем пользователя
-
+### Свойство _name_
+```javascript
+ //Строка с именем пользователя
+```
 
 
 
