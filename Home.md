@@ -63,7 +63,7 @@ class Tys{
 ### Метод _inputName_
 ### Метод _saveResult_
 ### Метод _getRatings_
-  
+*** 
 Программа использует паттерн PubSub, и реализует шину событий.
 
 
